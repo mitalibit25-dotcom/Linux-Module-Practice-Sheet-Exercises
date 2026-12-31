@@ -1,0 +1,11 @@
+mitali@DESKTOP-KE38HTU:~/Module1$ pwd
+/home/mitali/Module1
+mitali@DESKTOP-KE38HTU:~/Module1$ cd /
+mitali@DESKTOP-KE38HTU:/$ pwd
+/
+mitali@DESKTOP-KE38HTU:/$ cd ..
+mitali@DESKTOP-KE38HTU:/$ cd -
+/
+mitali@DESKTOP-KE38HTU:/$ cd ~/Module1
+mitali@DESKTOP-KE38HTU:~/Module1$ realpath .
+/home/mitali/Module1

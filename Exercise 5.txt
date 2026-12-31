@@ -1,0 +1,10 @@
+mitali@DESKTOP-KE38HTU:~/Module1$ mkdir Docs
+mitali@DESKTOP-KE38HTU:~/Module1$ mkdir Data
+mitali@DESKTOP-KE38HTU:~/Module1$ mkdir Scripts
+mitali@DESKTOP-KE38HTU:~/Module1$ mkdir Backup
+mitali@DESKTOP-KE38HTU:~/Module1$ ls
+Backup  Data  Docs  Scripts
+mitali@DESKTOP-KE38HTU:~/Module1$ mkdir -p Docs Data Scripts Backup
+mitali@DESKTOP-KE38HTU:~/Module1$ ls
+Backup  Data  Docs  Scripts
+mitali@DESKTOP-KE38HTU:~/Module1$

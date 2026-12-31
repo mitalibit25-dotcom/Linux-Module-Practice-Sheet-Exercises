@@ -1,0 +1,14 @@
+mitali@DESKTOP-KE38HTU:~/Module1$ ls
+mitali@DESKTOP-KE38HTU:~/Module1$ echo "Inspect user and session details"
+Inspect user and session details
+mitali@DESKTOP-KE38HTU:~/Module1$ whoami
+mitali
+mitali@DESKTOP-KE38HTU:~/Module1$ id
+uid=1000(mitali) gid=1000(mitali) groups=1000(mitali),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users)
+mitali@DESKTOP-KE38HTU:~/Module1$ who
+mitali   pts/1        2026-12-31 06:15
+mitali@DESKTOP-KE38HTU:~/Module1$ w
+ 06:25:30 up 10 min,  1 user,  load average: 0.43, 0.42, 0.24
+USER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU  WHAT
+mitali   pts/1    -                06:15   10:11   0.09s  0.09s -bash
+mitali@DESKTOP-KE38HTU:~/Module1$ ls
